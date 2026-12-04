@@ -1,10 +1,10 @@
 {
  "name": "spawnpanel",
- "version": "5.22",
- "file": "spawnpanel-5.22.pkg",
- "size": 240900,
- "sha256": "7382b09a297bb5383460a52ce1416509a08eb7d8ab97e01475a5cc5dc8baa9dd",
- "sig": "NlW7H9jC2kpPdKi3+o55fQ2mkznqVWMCK1mza9+TrCPFf8qRSnTdvqGvr5G3yxAVF9LlDYRwwhoGLRt+ABhIAg==",
- "notes": "v5.22: Job Reports — installers send vendo / PPPoE install details, GPS and photos from the SPAWN Installer phone app; the panel shows a notice and a badge; confirm, edit (installer original kept) or return with a note; installer accounts (add, new password, switch off). On confirm the report is saved to SpawnFi's Google Drive: Details PDF in the site folder (SpawnFi / 2 Vendos or 3 Subscribers (PPPoE)) and a row in Vendos list / Subscribers list. Needs cloud setup v7 + v7.1 and Apps Script v4.",
- "published": "2026-12-03T10:15:12.242Z"
+ "version": "5.23",
+ "file": "spawnpanel-5.23.pkg",
+ "size": 252760,
+ "sha256": "efe45518ffe46cf8679aafcf5fd1d6d7833c99919254d028cb40ef0b85932fcb",
+ "sig": "KDU69HA8JLpfTCuxaPOl2lLNSzMte5tVowHIHxk7M3KKDPqAzAt1phPYQxe9OVQN3V4iMRogTnng4QTi+b/EAQ==",
+ "notes": "v5.23: Biometric — the staff attendance device (Sindangan) from any panel: device and site-PC status, staff with fingerprint status and today’s time-in, add / rename / delete staff, enroll a finger, sync clock, read now, device info, restart, latest punches and command results. Commands go through the cloud to the site PC puller (v1.1); the device admin is never changed from the panel. Needs cloud bio setup v3 and puller installer v1.1.0 on the site PC.",
+ "published": "2026-12-04T11:41:31.052Z"
 }
