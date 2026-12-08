@@ -1,10 +1,10 @@
 {
  "name": "spawnpanel",
- "version": "5.24",
- "file": "spawnpanel-5.24.pkg",
- "size": 268993,
- "sha256": "df65e5967fa798cc262b8e8dc03482f068ba56cd47c4d8ac08178efac56b7478",
- "sig": "xwI+Lm0LVN+dHfY94vK4A0u14HRUX966P3l2ZWctoISQXQqaudACvFzzpM35v42IPG/XBUL5hksh6lsgjyk4Cw==",
- "notes": "v5.24: Activation on Confirm — Job Reports: ✓ Confirm & activate… shows a box under the report: pick the router (and line); vendo: switch on the lowest SPARE lane (VLAN + DHCP + hotspot on, owner written in the comment; backup first unless the router disk is low) or record a lane already built by hand (no router change); PPPoE: add the account (Firstname.Lastname, <n>M profile, the line's PPPoE VLAN, uniform password from Activation settings; a server that is off on that VLAN is switched on). Every router change is listed before it runs; the cloud (setup v7.2) reserves the number so two devices never give the same one; if the cloud refuses, the router change is undone. The installer's app shows the VLAN / PPPoE login only after the confirm. Spare lanes strip with a notice at 2 or fewer; spares hidden from Vendos/Sales/boards. Routers → Lines (port | bridge | PPPoE VLAN | name). Needs cloud setup v7.2 first.",
- "published": "2026-12-08T09:29:22.419Z"
+ "version": "5.24.1",
+ "file": "spawnpanel-5.24.1.pkg",
+ "size": 268732,
+ "sha256": "026e6d356720eb2c4b9ad590670cb3ee77a5f5693cbefdb03c14e9c3cd2d5e0b",
+ "sig": "CPdcQCG/FHU+PgWwampbtyqdP7KK0rOiMxcRaW5MMu+0GS43+xRI2d8nyXaevPBtnpUfDK5NwRI33uaZwY+GDg==",
+ "notes": "v5.24.1: Activation settings accept the uniform PPPoE password the owner uses (the board-password look-alike check was blocking it). Everything else as v5.24.",
+ "published": "2026-12-08T10:15:57.667Z"
 }
