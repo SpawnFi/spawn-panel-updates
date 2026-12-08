@@ -1,10 +1,10 @@
 {
  "name": "spawnpanel",
- "version": "5.23",
- "file": "spawnpanel-5.23.pkg",
- "size": 252760,
- "sha256": "efe45518ffe46cf8679aafcf5fd1d6d7833c99919254d028cb40ef0b85932fcb",
- "sig": "KDU69HA8JLpfTCuxaPOl2lLNSzMte5tVowHIHxk7M3KKDPqAzAt1phPYQxe9OVQN3V4iMRogTnng4QTi+b/EAQ==",
- "notes": "v5.23: Biometric — the staff attendance device (Sindangan) from any panel: device and site-PC status, staff with fingerprint status and today’s time-in, add / rename / delete staff, enroll a finger, sync clock, read now, device info, restart, latest punches and command results. Commands go through the cloud to the site PC puller (v1.1); the device admin is never changed from the panel. Needs cloud bio setup v3 and puller installer v1.1.0 on the site PC.",
- "published": "2026-12-04T11:41:31.052Z"
+ "version": "5.24",
+ "file": "spawnpanel-5.24.pkg",
+ "size": 268993,
+ "sha256": "df65e5967fa798cc262b8e8dc03482f068ba56cd47c4d8ac08178efac56b7478",
+ "sig": "xwI+Lm0LVN+dHfY94vK4A0u14HRUX966P3l2ZWctoISQXQqaudACvFzzpM35v42IPG/XBUL5hksh6lsgjyk4Cw==",
+ "notes": "v5.24: Activation on Confirm — Job Reports: ✓ Confirm & activate… shows a box under the report: pick the router (and line); vendo: switch on the lowest SPARE lane (VLAN + DHCP + hotspot on, owner written in the comment; backup first unless the router disk is low) or record a lane already built by hand (no router change); PPPoE: add the account (Firstname.Lastname, <n>M profile, the line's PPPoE VLAN, uniform password from Activation settings; a server that is off on that VLAN is switched on). Every router change is listed before it runs; the cloud (setup v7.2) reserves the number so two devices never give the same one; if the cloud refuses, the router change is undone. The installer's app shows the VLAN / PPPoE login only after the confirm. Spare lanes strip with a notice at 2 or fewer; spares hidden from Vendos/Sales/boards. Routers → Lines (port | bridge | PPPoE VLAN | name). Needs cloud setup v7.2 first.",
+ "published": "2026-12-08T09:29:22.419Z"
 }
