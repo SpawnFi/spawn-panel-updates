@@ -1,10 +1,10 @@
 {
  "name": "spawnpanel",
- "version": "5.24.1",
- "file": "spawnpanel-5.24.1.pkg",
- "size": 268732,
- "sha256": "026e6d356720eb2c4b9ad590670cb3ee77a5f5693cbefdb03c14e9c3cd2d5e0b",
- "sig": "CPdcQCG/FHU+PgWwampbtyqdP7KK0rOiMxcRaW5MMu+0GS43+xRI2d8nyXaevPBtnpUfDK5NwRI33uaZwY+GDg==",
- "notes": "v5.24.1: Activation settings accept the uniform PPPoE password the owner uses (the board-password look-alike check was blocking it). Everything else as v5.24.",
- "published": "2026-12-08T10:15:57.667Z"
+ "version": "5.25",
+ "file": "spawnpanel-5.25.pkg",
+ "size": 269830,
+ "sha256": "d45e6161b18d11cc48478bbc62485ca886383bd4db5618764f71798734ed7ac7",
+ "sig": "wUH16noz/DxG08exG4ytolPq0GFATXirsIHwKkdWu74LzQzvebO//AgOWhyVJcubw7i2uBACqfZVafk1w2FJDg==",
+ "notes": "v5.25: Job Reports — \"Installation fee (₱)\" right after Plan on PPPoE reports; toolbar shows installation fees of confirmed PPPoE reports today and this month (per installer on hover); group-chat text says installation fee.",
+ "published": "2026-12-15T05:14:49.197Z"
 }
