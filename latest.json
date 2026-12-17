@@ -1,10 +1,10 @@
 {
  "name": "spawnpanel",
- "version": "5.27",
- "file": "spawnpanel-5.27.pkg",
- "size": 277180,
- "sha256": "3308be0e7a1abfe57047e5c853306f749785dc291cca1f4f1a8860743d41ba6f",
- "sig": "BKADQJz1Mc424pRKJ+26EowbmpDYULiMS6mEiVsCq9ptKHEPkwmp076MTC/Gq58udCyCSAjbWUhyVJ5osXlOAA==",
- "notes": "v5.27: Waiting boards and Offline PPPoE are also kept in the cloud (needs cloud v7.3): each router's full list is sent when the pages read it and every 5 minutes; a board or account that is back (or removed) is deleted from the cloud automatically. A router that does not answer keeps its rows. Pages show \"cloud copy <time>\".",
- "published": "2026-12-16T02:32:49.981Z"
+ "version": "5.28",
+ "file": "spawnpanel-5.28.pkg",
+ "size": 278961,
+ "sha256": "024ca01d3d42860444562a7615a175dc5a90234a9b51c49ef2b98741cb2ddc10",
+ "sig": "pPA03HeYb9BP8ZAr+DDkJwvdKfRdAEkP72m7b+gBehiiDmIx/nMT5R6s8cJShJ4FIA3P/1buaHKt9/Q3EWcGDg==",
+ "notes": "v5.28: Job Reports — \"Copy for group chat\" in the owner's format (Name, Address, Contact Number, Server, PPPoE, vlan ID, Installation Fee, Monthly Bill, Plan, GPS, Installer and companion, Date Installed, Note); new report fields from installer app 1.5 (Server, Facebook, Email, Monthly bill, Companion); Confirm pre-selects the installer's Server. Needs cloud v7.5.",
+ "published": "2026-12-17T11:30:01.527Z"
 }
