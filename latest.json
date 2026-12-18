@@ -1,10 +1,10 @@
 {
  "name": "spawnpanel",
- "version": "5.31",
- "file": "spawnpanel-5.31.pkg",
- "size": 288035,
- "sha256": "4fe41cb0be6bc1cb7df27483efa37d054e9d3968221c2f643daecf3e97cc0687",
- "sig": "27mLTFVlCfEtKHrJLnvHttwHpGSaeR0XvM/YdVHhRcnWd7GFb89s4stsk/UG8PSlOF8BNy9Tn4rryCjtT7XuBQ==",
- "notes": "v5.31: Job Reports — a RETURNED report has a Remove button (asks once in the page, no pop-up); it leaves the cloud and the installer's app, the cloud keeps a copy (needs cloud v7.10). Includes v5.30: Installers 'Edit' (name, phone, new password) instead of 'New password'.",
- "published": "2026-12-18T10:00:49.936Z"
+ "version": "5.32",
+ "file": "spawnpanel-5.32.pkg",
+ "size": 289363,
+ "sha256": "4ac1e8bacb6ca3caf01d5ac4cd3ba37009c3185447000c685cd5e3bcdadf9fb4",
+ "sig": "qDncdtw9MW/SdGVjHhLPW76ioaNxukZ1KiBqNTHQZQNnQerJm5FLN4gXArmHb83t7xR3uUX2jf901LN8B+S9Ag==",
+ "notes": "v5.32: Job Reports — CONFIRMED reports save to Google Drive by themselves (office PC with the Drive link checks every 10 min; new, failed or changed reports; up to 5 per round; Audit log 'auto-save'). The Save to Drive button still works.",
+ "published": "2026-12-18T11:52:40.557Z"
 }
