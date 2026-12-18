@@ -1,10 +1,10 @@
 {
  "name": "spawnpanel",
- "version": "5.28",
- "file": "spawnpanel-5.28.pkg",
- "size": 278961,
- "sha256": "024ca01d3d42860444562a7615a175dc5a90234a9b51c49ef2b98741cb2ddc10",
- "sig": "pPA03HeYb9BP8ZAr+DDkJwvdKfRdAEkP72m7b+gBehiiDmIx/nMT5R6s8cJShJ4FIA3P/1buaHKt9/Q3EWcGDg==",
- "notes": "v5.28: Job Reports — \"Copy for group chat\" in the owner's format (Name, Address, Contact Number, Server, PPPoE, vlan ID, Installation Fee, Monthly Bill, Plan, GPS, Installer and companion, Date Installed, Note); new report fields from installer app 1.5 (Server, Facebook, Email, Monthly bill, Companion); Confirm pre-selects the installer's Server. Needs cloud v7.5.",
- "published": "2026-12-17T11:30:01.527Z"
+ "version": "5.29",
+ "file": "spawnpanel-5.29.pkg",
+ "size": 286269,
+ "sha256": "28e80a71bfeb74418c20ecbf62553bfd6b31ab7108895339fe50ec4c646e64e1",
+ "sig": "7jnXzl2DJ4iEEMSXQeHrC1GARWw5qCKaLu/sIvB65n9bgz2l07gFJEjo19v2ytPupJRWWh3VCyMh/Prx+g/YCw==",
+ "notes": "v5.29: On hold — Waiting boards get a \"Pulled out / Temp. off\" tab (Hold button: pulled out or temporarily disconnected + note); Offline PPPoE gets a \"Disconnected – overdue\" tab (Overdue button + every account disabled on the router). Held items leave the lists, counts, badges and Spawn Jobs; a hold ends by itself when the item is back. Needs cloud v7.6.",
+ "published": "2026-12-18T02:51:26.451Z"
 }
