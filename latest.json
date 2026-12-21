@@ -1,10 +1,10 @@
 {
  "name": "spawnpanel",
- "version": "5.34",
- "file": "spawnpanel-5.34.pkg",
- "size": 292079,
- "sha256": "861f4202bc3aaf6d155e9fefb72b239aee4a81a76918a5718b20aba332423aa0",
- "sig": "AmcEy33hwc5RWrI2ung7e8ntfbRmxCNQ0Skz6SFGT0dHg+NrhbItgac9JEJtiIjpKeKAwAzFsP6Sn5YSYCiKBw==",
- "notes": "v5.34: Job Reports group-chat text — GPS is now the last line (after Installer, Date Installed and Note) for both NEW VENDO and NEW SUBSCRIBER.",
- "published": "2026-12-21T03:41:57.775Z"
+ "version": "5.36",
+ "file": "spawnpanel-5.36.pkg",
+ "size": 293820,
+ "sha256": "2911d159067edb3c274424f545719922d98333bab89318a84ffe33e22826173d",
+ "sig": "pZxaohpTUQFNfefZrIgByoEowbveBtALJQlZZy0uB6cB2jEdoJLqUd8UDfERAD+1IJqY/eSLn33baAl+TUGWBw==",
+ "notes": "v5.36: Copy for group chat — one blank line before the GPS link. Includes v5.35: Confirm & activate Line box always shows, spare counts per line, starts on the first line with a spare.",
+ "published": "2026-12-21T06:56:37.812Z"
 }
