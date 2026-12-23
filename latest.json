@@ -1,10 +1,10 @@
 {
  "name": "spawnpanel",
- "version": "5.37",
- "file": "spawnpanel-5.37.pkg",
- "size": 294208,
- "sha256": "fdcd563d81d7a01164775a021659db5d5ceec0c53906f18c120c6da76587ef4c",
- "sig": "6T8oCyTRMI54EIlir0QuMPv/bP3kkX4QlRSmqZMiEY35xo9g/aTNLcrEYKjuCeMR0M/940WnZOWLsS0Ct5MWCw==",
- "notes": "Job Reports: Server filled from the activation router after Confirm & activate; Date Installed shown as \"December 21, 2026\"; Facebook and Email in Copy for group chat (PPPoE).",
- "published": "2026-12-22T02:44:10.372Z"
+ "version": "5.38",
+ "file": "spawnpanel-5.38.pkg",
+ "size": 296833,
+ "sha256": "173be7a511e73e46a934bf5ae4743ca8f83700d09cc9b9bc1d1ef7aa32c02cd8",
+ "sig": "EuBvliJA5Rjn0IgiHm2B68v/iH59R91ztVOsL85M9QX0kJFkt75aCl7P6FVK2Dn3KO/kK3zjiWUmXqNrZbx9Dg==",
+ "notes": "Job Reports: GPS pin changes card - approve / reject big pin moves (> 300 m) from the installer app, undo saved pins (needs cloud v7.14).",
+ "published": "2026-12-23T06:36:15.446Z"
 }
