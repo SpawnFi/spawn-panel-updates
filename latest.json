@@ -1,10 +1,10 @@
 {
  "name": "spawnpanel",
- "version": "5.38",
- "file": "spawnpanel-5.38.pkg",
- "size": 296833,
- "sha256": "173be7a511e73e46a934bf5ae4743ca8f83700d09cc9b9bc1d1ef7aa32c02cd8",
- "sig": "EuBvliJA5Rjn0IgiHm2B68v/iH59R91ztVOsL85M9QX0kJFkt75aCl7P6FVK2Dn3KO/kK3zjiWUmXqNrZbx9Dg==",
- "notes": "Job Reports: GPS pin changes card - approve / reject big pin moves (> 300 m) from the installer app, undo saved pins (needs cloud v7.14).",
- "published": "2026-12-23T06:36:15.446Z"
+ "version": "5.39",
+ "file": "spawnpanel-5.39.pkg",
+ "size": 315044,
+ "sha256": "6cd019e27a2671bbe5b74a28b7f5df3a8fa41eb9c54d9dfa9c3b5600bcd8d213",
+ "sig": "cSgj8zArGlcxlOY37mctJIxiIAZIR32tbFT7ltp+rH0PKaV7mO5/Ra6ha+A8QocN3ahN9YWtX8Nwf0jFU4Z+BQ==",
+ "notes": "New Inventory page: stock at Dicayas and Sindangan, shipments by bus or carried, give/return/install to installers, serial lookup, catalog import (needs cloud v7.15).",
+ "published": "2026-12-29T06:01:51.647Z"
 }
